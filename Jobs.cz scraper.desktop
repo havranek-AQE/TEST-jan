@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Jobs.cz scraper
+Comment=Otevře lokální webovou aplikaci pro stažení nabídek z Jobs.cz do CSV
+Exec=sh -c 'cd "$(dirname "$1")" && ./spustit_web_aplikaci.sh' dummy %k
+Terminal=false
+Categories=Utility;
